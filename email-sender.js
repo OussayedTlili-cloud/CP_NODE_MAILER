@@ -3,14 +3,14 @@ const nodemailer = require('nodemailer');
 const transporter = nodemailer.createTransport({
   service: 'gmail',
   auth: {
-    user: 'marc.kompar@gmail.com',
+    user: 'blabla@gmail.com',
     pass: 'vevl ledv rmex gyuy' // ← paste here
   }
 });
 
 const mailOptions = {
-  from: 'marc.kompar@gmail.com',
-  to: 'marc.kompar@gmail.com',
+  from: 'blabla@gmail.com',
+  to: 'blabla@gmail.com',
   subject: 'Hello from Node.js',
   text: 'Email sent successfully using Nodemailer!'
 };
